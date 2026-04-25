@@ -17,7 +17,7 @@ Both behaviors are nondeterministic — the same tap can produce either result d
 
 ## Demo
 
-**[Live demo →](https://ios-pwa-keyboard-fix.vercel.app)** *(deploy URL pending)*
+**[Live demo →](https://ios-pwa-keyboard-fix.vercel.app/)**
 
 Open it on a real iOS device. The "Add to Home Screen" install gives the closest reproduction of a real PWA.
 

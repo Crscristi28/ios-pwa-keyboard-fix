@@ -1,5 +1,11 @@
 # iOS PWA Keyboard Fix
 
+Fix iOS PWA keyboard scroll jumps and hidden inputs — React hooks for fixed bottom input bars.
+
+Available on [Live demo](https://ios-pwa-keyboard-fix.vercel.app/) · [GitHub](https://github.com/Crscristi28/ios-pwa-keyboard-fix) · [Architecture](docs/ARCHITECTURE.md) · [Common mistakes](docs/COMMON-MISTAKES.md) · [cristianb.cz](https://cristianb.cz)
+
+![version](https://img.shields.io/github/v/tag/Crscristi28/ios-pwa-keyboard-fix?label=version&color=ea580c) ![license](https://img.shields.io/badge/license-MIT-blue) ![react](https://img.shields.io/badge/react-18%20%7C%2019-61dafb) ![typescript](https://img.shields.io/badge/typescript-5-3178c6) ![status](https://img.shields.io/badge/npm-coming%20soon-lightgrey)
+
 A React implementation for fixed bottom input bars in iOS PWAs and Safari. It prevents Safari from scrolling the document on focus, and keeps the input bar above the keyboard reliably across keyboard switches, scrolling, and rotations.
 
 Most workarounds react after the page has already jumped. This fix **pre-lifts** the input bar before focus, then uses the Visual Viewport API to learn the stable keyboard height for future interactions — without per-device whitelists.

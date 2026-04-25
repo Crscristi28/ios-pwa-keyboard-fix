@@ -7,6 +7,12 @@ import { useEffect } from "react";
 // document moving away from scrollY: 0 and snaps it back, so the input
 // bar does not drift with the page.
 // Outside of this state the page scrolls normally.
+//
+// Important: this hook assumes the layout where window.scrollY stays at 0
+// because the page itself does not scroll — content scrolls inside <main>
+// with overflow-y:auto, while html/body/#root use overflow:hidden. See
+// README "Layout structure" and docs/ARCHITECTURE.md. Without that layout,
+// this lock will fight legitimate page scroll while the keyboard is open.
 export function useScrollLock(active: boolean) {
   useEffect(() => {
     if (!active) return;

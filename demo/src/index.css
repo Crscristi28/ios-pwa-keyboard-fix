@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #fafaf7;
+  --color-surface: #ffffff;
+  --color-surface-2: #f3f2ec;
+  --color-border: #e5e4e0;
+  --color-border-strong: #d4d3ce;
+  --color-text: #1a1814;
+  --color-text-dim: #6b6860;
+  --color-accent: #ea580c;
+  --color-accent-hover: #c2410c;
+  --color-accent-bg: #fff4ed;
+  --color-accent-border: #fdba74;
+  --color-good: #15803d;
+  --color-good-bg: #ecfdf5;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  overscroll-behavior-y: none;
+}
